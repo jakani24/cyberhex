@@ -1,5 +1,5 @@
 # Extend the official PHP image
-FROM php:apache
+FROM php:8.5.3RC1-apache-trixie
 
 # Install the mysqli extension
 RUN docker-php-ext-install mysqli
